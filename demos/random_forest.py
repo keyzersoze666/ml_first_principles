@@ -1,5 +1,6 @@
 import logging
 
+from sklearn.datasets import make_regression
 from sklearn.model_selection import train_test_split
 from sklearn.datasets import make_classification
 from sklearn.metrics import roc_auc_score
@@ -20,13 +21,13 @@ def classification():
     model = RandomForestClassifier(n_estimators=10, max_depth=4)
     model.fit(X_train, y_train)
     predictions = model.predict(X_test)[:, 1]
+    # print(predictions)
     print('classification, roc auc score: %s' % roc_auc_score(y_test, predictions))
 
 
 def regression():
-    # X, y = make_regression(n_samples=500, n_features=5, n_informative=5, n_targets=1, noise=0.05, random_state=1111,
-    #                        bias=0.5)
-    X, y = load_boston()
+    X, y = make_regression(n_samples=500, n_features=5, n_informative=5, n_targets=1, noise=0.05, random_state=1111,
+                           bias=0.5)
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.1, random_state=1111)
     model = RandomForestRegressor(n_estimators=50, max_depth=10, max_features=3, )
     model.fit(X_train, y_train)
@@ -35,5 +36,5 @@ def regression():
 
 
 if __name__ == '__main__':
-    # classification()
-    regression()
+    classification()
+    # regression()
