@@ -32,5 +32,8 @@ From the unpacked project directory ([upstream source](https://github.com/rushte
 
         pip install -r requirements.txt
 
+### How to run examples without relative imports
+        python -m demos.linear_models
+            
 ### Contributing
 Your contributions are always welcome!
