@@ -1,12 +1,12 @@
-# Machine learning algorithms 
+# Machine learning algorithms
 A collection of minimal and clean implementations of machine learning algorithms.
 
 ### Why?
 This project is targeting people who wants to learn internals of ml algorithms or implement them from scratch.  
 The code is much easier to follow than the optimized libraries and easier to play with.  
-All algorithms are implemented in Python, using numpy, scipy and autograd.
+All algorithms are implemented in Python, using numpy, scipy and autograd.  
 
-### Implemented: 
+### Implemented:
 * [Deep learning (MLP, CNN, RNN, LSTM)] (mla/neuralnet)
 * [Linear regression, logistic regression] (mla/linear_models.py)
 * [Random Forests] (mla/ensemble/random_forest.py)
@@ -21,7 +21,7 @@ All algorithms are implemented in Python, using numpy, scipy and autograd.
 * t-SNE
 * MCMC
 * Word2vec
-* Naive bayes 
+* Naive bayes
 * K-nearest neighbors
 * Adaboost
 * HMM
@@ -30,10 +30,11 @@ All algorithms are implemented in Python, using numpy, scipy and autograd.
 
 From the unpacked project directory ([upstream source](https://github.com/rushter/MLAlgorithms))
 
-        pip install -r requirements.txt
+        pip install scipy numpy
+        pip install .
 
-### How to run examples without relative imports
+### How to run examples without installation
         python -m demos.linear_models
-            
+
 ### Contributing
 Your contributions are always welcome!
