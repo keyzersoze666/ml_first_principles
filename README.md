@@ -37,5 +37,10 @@ From the unpacked project directory ([upstream source](https://github.com/rushte
 ### How to run examples without installation
         python -m demos.linear_models
 
+### How to run examples within Docker
+        docker build -t mlalgorithms .
+        docker run --rm -it mlalgorithms bash
+        python -m demos.linear_models
+
 ### Contributing
 Your contributions are always welcome!
