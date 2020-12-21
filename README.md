@@ -42,4 +42,4 @@ From the unpacked project directory ([upstream source](https://github.com/rushte
 
 Your contributions are always welcome!  
 Feel free to improve existing code, documentation or implement new algorithm.  
-Please open an issue to propose your changes if they big are enough.  
+Please open an issue to propose your changes if they are big enough.  
