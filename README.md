@@ -28,7 +28,7 @@ All algorithms are implemented in Python, using numpy, scipy and autograd.
 From the unpacked project directory ([upstream source](https://github.com/rushter/MLAlgorithms))
 
         pip install scipy numpy
-        pip install .
+        python setup.py develop
 
 ### How to run examples without installation
         python -m demos.linear_models
